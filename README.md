@@ -30,4 +30,4 @@ After updating these files, remove the web overlay in PRISM and add it again so 
 | `index.html`, `css/studio.css`, `js/studio.js` | Studio controls |
 | `overlay.html`, `css/graphics.css`, `js/overlay.js` | Graphics on the stream |
 | `js/shared.js` | Data shape and connection, used by both |
-| `assets/` | Logo and Noto Sans Thaana font (SIL Open Font License, see `assets/FONT-LICENSE.txt`) |
+| `assets/` | Logo and Dhivehi fonts: Faruma (normal) and MV Waheed (bold), credits in `assets/FONTS.txt` |

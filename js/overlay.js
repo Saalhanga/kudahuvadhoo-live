@@ -143,7 +143,11 @@
 
   addEventListener('resize', render);
   setInterval(tick, 250);
-  if (document.fonts) document.fonts.ready.then(() => { tickerSignature = ''; ticker(); });
+  // The Dhivehi fonts can arrive after the first draw: measure the scrolling news again.
+  if (document.fonts) {
+    document.fonts.addEventListener('loadingdone', () => { tickerSignature = ''; ticker(); });
+    ['400 20px Thaana', '700 20px Thaana'].forEach(f => document.fonts.load(f, '\u0780').catch(() => {}));
+  }
 
   if (isMonitor) {
     addEventListener('message', e => {

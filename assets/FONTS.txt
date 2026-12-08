@@ -1,0 +1,12 @@
+Dhivehi fonts used by this project, supplied by the channel owner and included unchanged.
+The credits below are copied from inside the font files. They are not covered by any
+licence of this project's code.
+
+faruma.ttf  -  Faruma (normal text)
+  Created by Ibrahim Yasir, calligraphy by Musthafa Mohamed, assisted by Ahmed Asif.
+  The President's Office 2002. All rights reserved.
+
+mv-waheed.otf  -  MV Waheed (bold text)
+  Named after the calligrapher Mr Abdulla Waheed of the Office of the President.
+  Created by Hassan Shujau and Hassan Hameed. Re-mapped by Ahmed Niyaz.
+  Key remapping and editing restricted.
